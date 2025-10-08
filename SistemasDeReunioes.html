@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Gerenciamento de Anotações de Reunião</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Sistema de Gerenciamento de Reunião</h1>
+    </header>
+
+    <section>
+        <form>
+            <label for="titulo1">Título da Reunião</label>
+            <input type="text" id="titulo">
+
+            <label for="participantes">Participantes</label>
+            <input type="text" id="participantes">
+
+            <label for="resumo">Resumo da Reunião</label>
+            <textarea id="resumo"></textarea>
+
+            <label for="data">Data da Reunião</label>
+            <input id="data" type="date">
+
+            <button id="btnCadastrar">Cadastrar Reunião</button>
+        </form>
+
+        <div id="modal">
+            <div id="modalConteudo">
+                <p id="conteudoModal"></p>
+                <button id="btnFechar" style="background-color: white; color: black;">[x]</button>
+            </div>
+        </div>
+
+        <div id="ocultar">
+            <label for="busca" style="margin-top: 20px;">Buscar por título ou participante</label>
+            <input type="text" id="busca">
+        </div>
+        
+        <button id="btnListar">Listar</button>
+
+        <button id="procurar" style="margin-top: 20px;">Proucurar</button>
+        
+        <div id="res"></div>
+
+        <button id="btnTema" style="margin-top: 20px;">Mudar Tema</button>
+        
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
